@@ -1,6 +1,6 @@
-# star-sand-rift
-
 # 星砂突襲
+
+[立即遊玩](https://jeffhome5370.github.io/star-sand-rift/) · [營運端後台](https://jeffhome5370.github.io/star-sand-rift/#ops/analytics)
 
 在倒數結束前採集星砂，並選擇適合航線的裝備。完成本輪後，點選「匯出本輪結果」即可查看營運端。
 
@@ -10,4 +10,4 @@
 
 ## 開啟與部署
 
-直接以瀏覽器開啟 `index.html` 即可遊玩。使用 GitHub Pages 時，以 `main` 分支的儲存庫根目錄發布。
+直接以瀏覽器開啟 `index.html` 即可遊玩。推送至 `main` 分支時，GitHub Actions 會自動將最新版發布到 GitHub Pages。
